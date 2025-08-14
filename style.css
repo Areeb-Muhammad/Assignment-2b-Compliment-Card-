@@ -1,0 +1,137 @@
+
+.clock{
+    height: 400px;
+    width: 400px;
+    border: 30px solid brown;
+    border-radius: 1000px;
+    position: relative;
+    margin: 60px auto;
+
+}
+
+.needles{
+    height: 20px;
+    width: 20px;
+    background-color: black;
+    border-radius: 100px;
+    position: relative;
+    top: 290px;
+    left: 660px;
+    
+    
+    
+    }
+
+.hrs{
+    height: 90px;
+    width: 5px;
+    background-color: rgb(189, 91, 91);
+    position: relative;
+    top: 20px;
+    left: 7px;
+    
+}
+
+.min{
+    height: 130px;
+    width: 5px;
+    background-color: blue;
+    position: relative;
+    top: -215px;
+    left: 17px;
+    transform-origin: bottom center; /* needle ka pivot point niche hoga */
+    transform: rotate(60deg);        /* 90deg = horizontal */
+
+;
+   
+}
+
+.num{
+    font-size: 50px;
+}
+
+
+.c1{
+    position: relative;
+    top: 20px;
+    left: 290px;
+}
+
+.c2{
+    position: relative;
+    left: 340px;
+    top: 30px;
+
+    
+}
+
+.c3{
+    position: relative;
+    left: 355px;
+    top: 40px;
+    
+}
+
+.c4{
+    position: relative;
+    left: 350px;
+    top: 60px;
+    
+}
+
+.c5{
+    position: relative;
+    left: 290px;
+    top: 85px;
+    
+}
+
+.c6{
+
+    position: relative;
+    left: 180px;
+    top: 60px;
+    
+}
+
+.c7{
+
+    position: relative;
+    left: 80px;
+    top: -35px;
+    
+}
+
+.c8{
+    position: relative;
+    left: 20px;
+    top: -170px;
+}
+
+.c9{
+    position: relative;
+    left: 20px;
+    top: -305px;
+    
+}
+
+.c10{
+    position: relative;
+    left: 31px;
+    top: -436px;
+    
+}
+
+.c11{
+    position: relative;
+    left: 90px;
+    top: -557px;
+    
+}
+
+.c12{
+    position: relative;
+    left: 175px;
+    top: -635px;
+    
+}
